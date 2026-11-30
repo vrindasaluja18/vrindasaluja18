@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="assets/topology.jpg" alt="a torus of glowing filaments" width="100%">
+
 <pre>
 ┌─ DEEP FIELD ─────────────────────────────────────────────┐
 │                                                          │
@@ -25,6 +27,7 @@ the number, the compute it cost, and the ways it can be wrong.
 | operator | Vrinda |
 | orbit | India |
 | status | third-year undergrad, ML systems |
+| open to | research engineering and ML systems roles |
 | doctrine | bound first, measure second, falsify third |
 | budget | 8 GB RAM · CPU only · no CUDA |
 | reads | power spectra, persistence diagrams, level sets |
@@ -46,14 +49,11 @@ Also in the rack: **[vpden](https://github.com/vrindasaluja18/vpden)** (does vol
 
 ## ▚ 02 · SHAPES
 
-<pre>
-scattered          two clusters       ring
-·   ·  ·        →  ●●●   ■■■       →   ╭───╮
-  ·  ·  ·       →  ●●●   ■■■       →   │   │
-·  ·    ·       →  ●●●   ■■■       →   │   │
-·    ·  ·                              ╰───╯
-β₀ = 1             β₀ = 2             β₁ = 1
-</pre>
+<div align="center">
+<img src="assets/embedding.gif" alt="a closed trajectory tracing a torus" width="620">
+</div>
+
+*One closed trajectory on a torus. Sample it at a coarser stride and the same picture comes back with fewer points: that is the whole of [spectral-floor](https://github.com/vrindasaluja18/spectral-floor).*
 
 Three shapes cover almost everything I work on, and each one has a number attached.
 
@@ -87,9 +87,17 @@ Each one started as `A ≠ B` where `A` should equal `B`, measured over N trials
 - Compute is a budget: state the FLOPs, bytes, memory and wall clock, then say what they buy.
 - Every repo here runs on a laptop CPU. No cluster, no accelerator, no excuse.
 
-## ▚ 05 · COMMS
+## ▚ 05 · AVAILABLE
 
-Open to research and engineering work where the numbers matter.
+I am looking for a research engineering or ML systems role: an internship now, a new-grad position
+when I finish. Small teams, tight constraints, problems where a number settles the argument.
+
+| what I bring | the repo that proves it |
+| :-- | :-- |
+| a floor you can compute before training anything | [spectral-floor](https://github.com/vrindasaluja18/spectral-floor) |
+| a memory budget argued in bytes, not vibes | [doom_esn](https://github.com/vrindasaluja18/doom_esn), [ridge](https://github.com/vrindasaluja18/ridge) |
+| shape certificates that refuse when they cannot decide | [homeo](https://github.com/vrindasaluja18/homeo) |
+| a C++ stack with no GPU, no ROS, and benchmarks from real runs | [luna](https://github.com/vrindasaluja18/luna) |
 
 [salujavrinda018@gmail.com](mailto:salujavrinda018@gmail.com) · [LinkedIn](https://www.linkedin.com/in/vrinda-saluja-rl/) · [GitHub](https://github.com/vrindasaluja18)
 
