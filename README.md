@@ -1,11 +1,9 @@
 <div align="center">
 
-<img src="assets/topology.jpg" alt="a torus of glowing filaments" width="100%">
+<img src="assets/topology.jpg" alt="Vrinda, over a torus of glowing filaments" width="100%">
 
 <pre>
 ┌─ DEEP FIELD ─────────────────────────────────────────────┐
-│                                                          │
-│    V R I N D A                                           │
 │                                                          │
 │    ML research                                           │
 │    the maths is cheap · memory is precious               │
@@ -29,7 +27,8 @@ C++17, Eigen as the only dependency: SLAM, Morse topology, corridor planning and
 
 ## ▚ OPEN SOURCE
 
-[thu-ml/tianshou #1316](https://github.com/thu-ml/tianshou/pull/1316) merged: CQL drew its random actions from a normal distribution and ignored the action box.
+- [thu-ml/tianshou #1316](https://github.com/thu-ml/tianshou/pull/1316) merged: CQL drew its random actions from a normal distribution and ignored the action box.
+- [Jittor/jittor #18033](https://github.com/Jittor/jittor/pull/18033) merged: TotalCodingRate self-supervised loss, cherry-picked upstream as `8224841d`.
 
 ## ▚ AVAILABLE
 
