@@ -1,6 +1,7 @@
-<p align="center"><img src="assets/banner.jpg" alt="A torus of luminous filaments in cyan, violet and amber" width="100%"><img src="assets/name.png" alt="VRINDA" width="100%"></p>
+<p align="center"><img src="assets/banner.jpg" alt="A torus of luminous filaments in cyan, violet and amber" width="100%"></p>
 
-<p align="center"><sub>ML research · 8 GB of RAM · no GPU · no excuses</sub></p>
+<h1 align="center">V R I N D A</h1>
+<p align="center"><sub>ML research · 8 GB of RAM</sub></p>
 <p align="center"><i>Break the model. Test what the data says. See if the computer agrees.</i></p>
 
 ## ▚ DOCTRINE
