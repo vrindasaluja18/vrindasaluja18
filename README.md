@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/topology.jpg" alt="Vrinda, over a torus of glowing filaments" width="100%">
+<img src="assets/banner.jpg" alt="Vrinda, over a torus of glowing filaments" width="100%">
 
 <pre>
 ┌─ DEEP FIELD ───────────────────────────────────────┐
