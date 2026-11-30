@@ -1,22 +1,15 @@
 <img src="assets/topology.jpg" alt="Vrinda, over a torus of glowing filaments" width="100%">
 
-<table>
-  <tr>
-    <td valign="middle">
 <pre>
-┌─ DEEP FIELD ─────────────────────────────────────────────┐
-│                                                          │
-│    ML research                                           │
-│    the maths is cheap · memory is precious               │
-│                                                          │
-└──────────────────────────────────────────────────────────┘
+┌─ DEEP FIELD ───────────────────────────────────────┐
+│                                                    │
+│    ML research                                     │
+│    the maths is cheap · memory is precious         │
+│                                                    │
+└────────────────────────────────────────────────────┘
 </pre>
-    </td>
-    <td valign="middle" align="right">
-      <img src="assets/embedding.gif" alt="a closed trajectory tracing a torus" width="330">
-    </td>
-  </tr>
-</table>
+
+<img src="assets/embedding.gif" alt="a closed trajectory tracing a torus" width="330">
 
 **ML research that fits in 8 GB.** Memory, sampling and shape, measured on a laptop CPU.
 
