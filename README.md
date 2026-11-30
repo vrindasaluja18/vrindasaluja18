@@ -25,6 +25,8 @@ A 48-byte 8-bit state matches a 1600-byte reservoir (**237 vs 238**). The 1600-b
 **[luna](https://github.com/vrindasaluja18/luna)** — SLAM with no GPU and no ROS. **[Read the essay ↗](https://vrindasaluja18.github.io/luna/)**
 C++17, Eigen as the only dependency: SLAM → mapping → Morse topology → corridor planning → MPC, against a built-in simulator, in **~10 MB resident** on 8 GB and 4 cores.
 
+<p align="center"><img src="assets/luna_clusters.gif" alt="Point cloud resolving into density and two clusters" width="62%"></p>
+
 **[ridge](https://github.com/vrindasaluja18/ridge)** — run a coding model on 8 GB and say *why* it works.
 AVX-512 kernels and a cost model, not a wrapper. Direct SSD reads run at **0.177 GB/s**; streaming a 3 GB working set once per token is **17 s/token**. The "architect on SSD, DMA per token" design is off by **~100×**, and no engineering fixes arithmetic.
 
@@ -40,7 +42,13 @@ AVX-512 kernels and a cost model, not a wrapper. Direct SSD reads run at **0.177
 
 ## ▚ OPEN SOURCE
 
-I want in on codebases that aren't mine. Merged so far:
+I want in on codebases that aren't mine.
+
+I love open source. It is where the work gets checked by people who owe me nothing, and where I learn the fastest. I am here to learn in public and leave the code a little better than I found it. Give me the unglamorous bug, the missing test, the doc that lies — I will take it.
+
+[Work that matters →](https://github.com/search?q=author%3Avrindasaluja18+type%3Apr&type=pullrequests)
+
+Merged so far:
 
 - **[thu-ml/tianshou #1316](https://github.com/thu-ml/tianshou/pull/1316)** — CQL ignored the action bounds: it sampled random actions from a normal distribution. Fixed to uniform over the box, pooled in log-sum-exp. **Merged.**
 - **[Jittor/jittor #18033](https://github.com/Jittor/jittor/pull/18033)** — TotalCodingRate self-supervised loss (EMP-SSL). **Cherry-picked upstream as `8224841d`.**
