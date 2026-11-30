@@ -19,10 +19,9 @@ An information-theoretic floor on temporal sampling rate, derived from the power
 The Bayes-optimal memory is computed exactly, then LSTM, Transformer, RWKV, Mamba and a delay-embedding MLP are scored against the true posterior. The architecture is not the answer. The *kind* of memory is.
 
 **[doom_esn](https://github.com/vrindasaluja18/doom_esn)** — how little memory does a Doom agent need?
-<img src="assets/doom_return_vs_bytes.png" alt="greedy return against resident state bytes on three ViZDoom tasks" width="100%">
 A 48-byte 8-bit state matches a 1600-byte reservoir (**237 vs 238**). The 1600-byte reservoir is no better than a uniform-random policy (**244**). The caveat: TakeCover rewards the current frame, so a delay line carries the whole signal. Indexed in the **[XERJ Corpus Hub](https://hub.xerj.org/contributors/vrindasaluja18)** — the reference memory AI coding agents search before they write code.
 
-**[luna](https://github.com/vrindasaluja18/luna)** — SLAM with no GPU and no ROS. **[Read the essay ↗](https://vrindasaluja18.github.io/luna/)**
+**[luna](https://github.com/vrindasaluja18/luna)** — SLAM on a CPU, no ROS. **[Read the essay ↗](https://vrindasaluja18.github.io/luna/)**
 C++17, Eigen as the only dependency: SLAM → mapping → Morse topology → corridor planning → MPC, against a built-in simulator, in **~10 MB resident** on 8 GB and 4 cores.
 
 <p align="center"><img src="assets/luna_clusters.gif" alt="Point cloud resolving into density and two clusters" width="62%"></p>
@@ -34,7 +33,7 @@ AVX-512 kernels and a cost model, not a wrapper. Direct SSD reads run at **0.177
 <summary><b>▚ MORE: EEG · topology · delay embedding</b></summary>
 
 - **[eeg-preictal-esn](https://github.com/vrindasaluja18/eeg-preictal-esn)** — Takens delay embedding → echo-state network → ridge readout, on a single EEG channel. Predicting the preictal transition on a CPU.
-- **[eidos](https://github.com/vrindasaluja18/eidos)** — measures the invariants of a time series (mutual information, Hankel rank, DMD, canonical correlations) and names the least-structured model class that can represent it. No training. No GPU.
+- **[eidos](https://github.com/vrindasaluja18/eidos)** — measures the invariants of a time series (mutual information, Hankel rank, DMD, canonical correlations) and names the least-structured model class that can represent it. No training. CPU only.
 - **[homeo](https://github.com/vrindasaluja18/homeo)** — persistent homology and DMD to stop a JEPA-style encoder from collapsing. Includes a short proof that VICReg's variance and covariance terms cannot tell a ring from Gaussian noise.
 - **[vpden](https://github.com/vrindasaluja18/vpden)** — volume-preserving delay-embedding networks: restore the Markov property at a smaller embedding dimension than contracting GRU/LSTM/Transformer.
 
