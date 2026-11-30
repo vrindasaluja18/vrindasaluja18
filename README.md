@@ -3,7 +3,7 @@
 <pre>
 ┌─ DEEP FIELD ─────────────────────────────────────────────┐
 │                                                          │
-│    V R I N D A   S A L U J A                             │
+│    V R I N D A                                           │
 │                                                          │
 │    delay embeddings · world models · RL systems          │
 │    the maths is cheap · memory is precious               │
@@ -13,18 +13,21 @@
 
 </div>
 
-I build small systems that answer one measurable question each, then publish the number,
-the compute it cost, and the ways it can be wrong.
+I am obsessed with maths, and the shapes keep arriving on their own: cluster the points and the
+density separates, delay-embed a signal and a torus appears, follow the level sets and the
+corridors are already there. So each repo here answers one measurable question, then publishes
+the number, the compute it cost, and the ways it can be wrong.
 
 ## ▚ 00 · TELEMETRY
 
 | field | value |
 | :-- | :-- |
-| operator | Vrinda Saluja |
+| operator | Vrinda |
 | orbit | India |
 | status | third-year undergrad, ML systems |
 | doctrine | bound first, measure second, falsify third |
 | budget | 8 GB RAM · CPU only · no CUDA |
+| reads | power spectra, persistence diagrams, level sets |
 | transmit | [salujavrinda018@gmail.com](mailto:salujavrinda018@gmail.com) |
 | signal | [linkedin.com/in/vrinda-saluja-rl](https://www.linkedin.com/in/vrinda-saluja-rl/) |
 
@@ -41,7 +44,26 @@ the compute it cost, and the ways it can be wrong.
 
 Also in the rack: **[vpden](https://github.com/vrindasaluja18/vpden)** (does volume-preserving state restore the Markov property at smaller embedding dimension?), **[eeg-preictal-esn](https://github.com/vrindasaluja18/eeg-preictal-esn)** (Takens embedding + reservoir for EEG seizure prediction, CPU).
 
-## ▚ 02 · SIGNALS
+## ▚ 02 · SHAPES
+
+<pre>
+scattered          two clusters       ring
+·   ·  ·        →  ●●●   ■■■       →   ╭───╮
+  ·  ·  ·       →  ●●●   ■■■       →   │   │
+·  ·    ·       →  ●●●   ■■■       →   │   │
+·    ·  ·                              ╰───╯
+β₀ = 1             β₀ = 2             β₁ = 1
+</pre>
+
+Three shapes cover almost everything I work on, and each one has a number attached.
+
+- **Clusters.** Two Gaussians with the same mean and covariance are still two clusters by density, and a covariance penalty cannot see the difference (exact proof in [homeo](https://github.com/vrindasaluja18/homeo)). Clustering is the cheapest shape test I know, so it is the first thing I run on a new dataset.
+- **Rings and tori.** Delay-embed a quasi-periodic signal and the points land on a 2-torus: a Hankel matrix with a sharp singular-value gap at rank 4, Betti numbers (1,2,1), frequencies recovered to 5 digits. The same fold appears in [spectral-floor](https://github.com/vrindasaluja18/spectral-floor), where decimating by stride `s` is the map `z ↦ z^s` on the spectrum.
+- **Corridors.** Take the level sets of a map and keep the critical points, and free space becomes a graph of corridors and saddles. [luna](https://github.com/vrindasaluja18/luna) plans on exactly that graph, with passage width as the edge weight.
+
+The maths is cheap and the shape is already in the data. The job is to compute it without inventing it.
+
+## ▚ 03 · SIGNALS
 
 **Merged upstream**
 
@@ -56,15 +78,16 @@ Also in the rack: **[vpden](https://github.com/vrindasaluja18/vpden)** (does vol
 
 Each one started as `A ≠ B` where `A` should equal `B`, measured over N trials, with a test that fails on `main`.
 
-## ▚ 03 · PROTOCOL
+## ▚ 04 · PROTOCOL
 
 - A claim ships as **bound, measurement, falsifier**. Anything less is a topic, not a result.
 - The negative result goes on the first screen, before the good news.
 - A test that cannot fail is not a test. Tests that must fail are run on purpose.
+- If the answer is a shape, it should be an integer (a Betti number) with a refusal, not a score.
 - Compute is a budget: state the FLOPs, bytes, memory and wall clock, then say what they buy.
 - Every repo here runs on a laptop CPU. No cluster, no accelerator, no excuse.
 
-## ▚ 04 · COMMS
+## ▚ 05 · COMMS
 
 Open to research and engineering work where the numbers matter.
 
