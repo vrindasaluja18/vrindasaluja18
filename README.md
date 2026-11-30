@@ -1,7 +1,8 @@
-<div align="center">
-
 <img src="assets/topology.jpg" alt="Vrinda, over a torus of glowing filaments" width="100%">
 
+<table>
+  <tr>
+    <td valign="middle">
 <pre>
 ┌─ DEEP FIELD ─────────────────────────────────────────────┐
 │                                                          │
@@ -10,10 +11,12 @@
 │                                                          │
 └──────────────────────────────────────────────────────────┘
 </pre>
-
-<img src="assets/embedding.gif" alt="a closed trajectory tracing a torus" width="620">
-
-</div>
+    </td>
+    <td valign="middle" align="right">
+      <img src="assets/embedding.gif" alt="a closed trajectory tracing a torus" width="330">
+    </td>
+  </tr>
+</table>
 
 **ML research that fits in 8 GB.** Memory, sampling and shape, measured on a laptop CPU.
 
