@@ -1,12 +1,12 @@
 <pre>
-┌─ DEEP FIELD ────────────────────────────────────────────────────┐
-│                                                                 │
-│   V R I N D A                                                   │
-│   ML research · 8 GB of RAM · no GPU · no excuses               │
-│                                                                 │
-│   I strip a model until it breaks, then I write down where.     │
-│                                                                 │
-└─────────────────────────────────────────────────────────────────┘
+┌─ DEEP FIELD ─────────────────────────────────────────────────────────────────┐
+│                                                                              │
+│   V R I N D A                                                                │
+│   ML research · 8 GB of RAM · no GPU · no excuses                            │
+│                                                                              │
+│   Break the model. Test what the data says. See if the computer agrees.      │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
 </pre>
 
 ## ▚ DOCTRINE
