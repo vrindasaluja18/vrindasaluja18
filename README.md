@@ -1,9 +1,3 @@
-<p align="center">
-<img src="assets/luna_scenario.png" alt="LUNA: estimated path against truth, the Morse corridor graph, and passage widths" width="100%">
-</p>
-
-<p align="center"><sub><b>LUNA</b> · SLAM → Morse corridor graph → MPC · ATE RMSE <b>0.01 m</b> · <b>0 collisions</b></sub></p>
-
 <pre>
 ┌─ DEEP FIELD ────────────────────────────────────────────────────┐
 │                                                                 │
@@ -58,9 +52,6 @@ I want in on codebases that aren't mine. Merged so far:
 - **[thu-ml/tianshou #1316](https://github.com/thu-ml/tianshou/pull/1316)** — CQL ignored the action bounds: it sampled random actions from a normal distribution. Fixed to uniform over the box, pooled in log-sum-exp. **Merged.**
 - **[Jittor/jittor #18033](https://github.com/Jittor/jittor/pull/18033)** — TotalCodingRate self-supervised loss (EMP-SSL). **Cherry-picked upstream as `8224841d`.**
 
-Still trying, still hungry: `lerobot`, `faiss`, `candle`, `TVM`.
-I'll take the unglamorous bug — the one nobody wants.
-
 ## ▚ ARSENAL
 
 C++17 · Python · JAX · PyTorch · Eigen · SIMD / AVX-512 · spectral methods · delay embedding · persistent homology · reservoir computing · SLAM · MPC
@@ -75,8 +66,6 @@ Coffee. Mathematics. The shape of things. Code close to the metal.
 `ridge` — measuring the memory roof on an EPYC 9B14.
 
 ## ▚ AVAILABLE
-
-I don't want a job. I want a problem worth breaking.
 
 Open to research and engineering work where the numbers matter.
 
