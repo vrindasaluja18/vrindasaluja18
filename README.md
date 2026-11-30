@@ -9,8 +9,6 @@
 └─────────────────────────────────────────────────────────────────┘
 </pre>
 
-Your benchmark is probably lying to you. Mine might be too — so I ship the falsifier with the result.
-
 ## ▚ DOCTRINE
 
 - **Assume your result is wrong** until it survives you.
