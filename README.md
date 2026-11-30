@@ -1,3 +1,5 @@
+<div align="center">
+
 <img src="assets/topology.jpg" alt="Vrinda, over a torus of glowing filaments" width="100%">
 
 <pre>
@@ -10,6 +12,8 @@
 </pre>
 
 <img src="assets/embedding.gif" alt="a closed trajectory tracing a torus" width="330">
+
+</div>
 
 **ML research that fits in 8 GB.** Memory, sampling and shape, measured on a laptop CPU.
 
