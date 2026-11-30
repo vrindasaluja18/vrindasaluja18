@@ -99,6 +99,9 @@ when I finish. Small teams, tight constraints, problems where a number settles t
 | shape certificates that refuse when they cannot decide | [homeo](https://github.com/vrindasaluja18/homeo) |
 | a C++ stack with no GPU, no ROS, and benchmarks from real runs | [luna](https://github.com/vrindasaluja18/luna) |
 
+If you have a problem where the answer should be a number, send it. I will reply with the bound,
+the measurement, and the place where it breaks.
+
 [salujavrinda018@gmail.com](mailto:salujavrinda018@gmail.com) · [LinkedIn](https://www.linkedin.com/in/vrinda-saluja-rl/) · [GitHub](https://github.com/vrindasaluja18)
 
 <sub>end of transmission</sub>
