@@ -4,6 +4,15 @@
 <p align="center"><sub>ML research · 8 GB of RAM</sub></p>
 <p align="center"><i>Break the model. Test what the data says. See if the computer agrees.</i></p>
 
+<p align="center">
+  <img alt="Open to work" src="https://img.shields.io/badge/Open%20to%20work-full--time%20roles-2ea44f?style=for-the-badge">
+  <img alt="Age 20" src="https://img.shields.io/badge/age-20-6f42c1?style=for-the-badge">
+  <img alt="New Delhi, India" src="https://img.shields.io/badge/New%20Delhi-India-1f6feb?style=for-the-badge">
+  <img alt="Ready to relocate" src="https://img.shields.io/badge/relocation-ready%20to%20move-f0883e?style=for-the-badge">
+</p>
+
+<p align="center"><b>I am looking for a job.</b> Full-time ML research / engineering roles. Age 20, based in New Delhi, and ready to relocate.</p>
+
 ## ▚ DOCTRINE
 
 - **Assume your result is wrong** until it survives you.
@@ -56,6 +65,10 @@ Coffee. Mathematics. The shape of things. Code close to the metal.
 
 ## ▚ AVAILABLE
 
-Open to research and engineering work where the numbers matter.
+**Actively looking for a job** — full-time research and engineering roles where the numbers matter.
+
+- **Age** 20
+- **Location** New Delhi, India
+- **Relocation** ready to move anywhere
 
 [salujavrinda018@gmail.com](mailto:salujavrinda018@gmail.com) · [LinkedIn](https://www.linkedin.com/in/vrinda-saluja-rl/) · [GitHub](https://github.com/vrindasaluja18) · [XERJ](https://hub.xerj.org/contributors/vrindasaluja18)
