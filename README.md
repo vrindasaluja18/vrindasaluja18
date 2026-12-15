@@ -48,7 +48,14 @@ AVX-512 kernels and a cost model, not a wrapper. Direct SSD reads run at **0.177
 
 ## ▚ OPEN SOURCE
 
-I want in on codebases that aren't mine — I love open source. Merged so far: [tianshou #1316](https://github.com/thu-ml/tianshou/pull/1316) · [jittor #18033](https://github.com/Jittor/jittor/pull/18033).
+I want in on codebases that aren't mine — I love open source.
+
+**[drake](https://github.com/RobotLocomotion/drake) · [#25392](https://github.com/RobotLocomotion/drake/pull/25392) · merged Dec 2026** — the Lyapunov solvers in Drake's math library, from **O(n⁴) to O(n³)**.
+A dense Kronecker system was formed and factorized at every level of the reduced Sylvester step. Since `S1ᵀ` is lower quasi-triangular, block row *i* of the solution depends only on rows `0..i`, so block forward substitution solves it in order and no local system exceeds 4×4. The maintainer's own timing on a 640-state input: **7.84×** continuous and **7.26×** discrete on realistic dense input, **52.5×** and **35.1×** on input already in real Schur form. Largest relative Frobenius difference from the old solver: **6.23e-16**. 41 regression tests, including new leading-block cases for the 2×2 base solve.
+
+**[tianshou](https://github.com/thu-ml/tianshou) · [#1316](https://github.com/thu-ml/tianshou/pull/1316) · merged Nov 2026** — CQL drew random actions from a Gaussian instead of the action box, and pooled the log-sum-exp over the wrong set. Both fixed.
+
+**[jittor](https://github.com/Jittor/jittor) · [#18033](https://github.com/Jittor/jittor/pull/18033) · adopted in [`8224841d4`](https://github.com/Jittor/jittor/commit/8224841d4)** — a TotalCodingRate anti-collapse loss ported from EMP-SSL, built only from existing operators. Closed as superseded: the maintainer picked the implementation and its tests into the library directly.
 
 ## ▚ ARSENAL
 
