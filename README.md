@@ -24,45 +24,30 @@
 ## ▚ SELECTED WORK
 
 **[spectral-floor](https://github.com/vrindasaluja18/spectral-floor)** — how fast must a world model look?
+
+<p align="center"><img src="assets/spectral-floor.svg" alt="The spectrum is an even measure on a circle; stride s folds s copies onto one; on a torus each axis folds separately." width="100%"></p>
+
 An information-theoretic floor on temporal sampling rate, derived from the power spectrum *before any training*. On a long-memory AR(1) process, a best-in-class linear predictor lands within **11%** of it at every stride. Miss the symmetry and the floor reads **46% low**.
 
-**[credence](https://github.com/vrindasaluja18/credence)** — where does a POMDP agent keep its beliefs?
-The Bayes-optimal memory is computed exactly, then LSTM, Transformer, RWKV, Mamba and a delay-embedding MLP are scored against the true posterior. In the preregistered tests, the architecture was not the answer. The *kind* of memory was.
-
 **[doom_esn](https://github.com/vrindasaluja18/doom_esn)** — how little memory does a Doom agent need?
-A 48-byte 8-bit state matches a 1600-byte reservoir (**237 vs 238**). The 1600-byte reservoir is no better than a uniform-random policy (**244**). The caveat: TakeCover rewards the current frame, so a delay line carries the whole signal. One corpus selected for the **[XERJ Corpus Hub](https://hub.xerj.org/contributors/vrindasaluja18)** — an index that serves worked examples to coding agents.
+A 48-byte 8-bit state matches a 1600-byte reservoir (**237 vs 238**), and the 1600-byte reservoir scores the same as a uniform-random policy (**244**). The caveat: TakeCover rewards the current frame, so a delay line carries the whole signal. One corpus selected for the **[XERJ Corpus Hub](https://hub.xerj.org/contributors/vrindasaluja18)** — an index that serves worked examples to coding agents.
 
-**[luna](https://github.com/vrindasaluja18/luna)** — SLAM on a CPU, no ROS. **[Read the essay ↗](https://vrindasaluja18.github.io/luna/)**
-C++17, Eigen as the only dependency: SLAM → mapping → Morse topology → corridor planning → MPC, against a built-in simulator (simulation only — no hardware runs yet), in **~10 MB resident** on 8 GB and 4 cores.
-
-**[ridge](https://github.com/vrindasaluja18/ridge)** — run a coding model on 8 GB and say *why* it does — or does not — work.
-AVX-512 kernels and a cost model, not a wrapper. Direct SSD reads run at **0.177 GB/s**; streaming a 3 GB working set once per token is **17 s/token**. The "architect on SSD, DMA per token" design is off by **~100×**, and no amount of IO engineering fixes arithmetic.
-
-<details>
-<summary><b>▚ MORE: EEG · topology · delay embedding</b></summary>
-
-- **[eeg-preictal-esn](https://github.com/vrindasaluja18/eeg-preictal-esn)** — Takens delay embedding → echo-state network → ridge readout, on a single EEG channel. Trying to detect the preictal transition on a CPU.
-- **[eidos](https://github.com/vrindasaluja18/eidos)** — measures the invariants of a time series (mutual information, Hankel rank, DMD, canonical correlations) and names the least-structured model class that can represent it. No training. CPU only.
-- **[homeo](https://github.com/vrindasaluja18/homeo)** — persistent homology and DMD to measure when a JEPA-style encoder collapses. Includes an exact short proof that VICReg's variance and covariance terms cannot tell a ring from Gaussian noise. One synthetic system, a linear encoder, three seeds — a mechanism with numbers, not a claim about real JEPA training.
-- **[vpden](https://github.com/vrindasaluja18/vpden)** — volume-preserving delay-embedding networks, testing whether they restore the Markov property at a smaller embedding dimension than contracting GRU/LSTM/Transformer.
-
-</details>
+**[luna](https://github.com/vrindasaluja18/luna)** — SLAM, mapping and planning on a CPU. **[Read the essay ↗](https://vrindasaluja18.github.io/luna/)**
+C++17, Eigen as the only dependency: SLAM → mapping → Morse topology → corridor planning → MPC, validated in a built-in simulator, in **~10 MB resident** on 8 GB and 4 cores.
 
 ## ▚ OPEN SOURCE
 
 **Landed so far:**
 
-**[drake](https://github.com/RobotLocomotion/drake) · [#25392](https://github.com/RobotLocomotion/drake/pull/25392) · merged Dec 2026** — the Lyapunov solvers in Drake's math library, from **O(n⁴) to O(n³)**.
+<p align="center"><img src="assets/open-source.svg" alt="Cycling through three contributions: drake, tianshou, jittor." width="100%"></p>
+
+[drake #25392](https://github.com/RobotLocomotion/drake/pull/25392) · [tianshou #1316](https://github.com/thu-ml/tianshou/pull/1316) · [jittor #18033](https://github.com/Jittor/jittor/pull/18033)
+
+**The drake change, drawn:**
 
 <p align="center"><img src="assets/lyapunov.svg" alt="Before: one dense Kronecker system factorized at every level. After: block rows solved in order, each local system at most 4x4." width="100%"></p>
 
-The old code built a dense `(q·n)×(q·n)` system at every level and factorized it. But `S1ᵀ` is lower quasi-triangular, so row *i* of the answer only needs rows `0..i`. Solve it in order and the big matrix never has to exist.
-
-Maintainer's timing on a 640-state input: **7.84×** continuous, **7.26×** discrete. Largest relative difference from the old solver **6.23e-16**, over 41 regression tests.
-
-**[tianshou](https://github.com/thu-ml/tianshou) · [#1316](https://github.com/thu-ml/tianshou/pull/1316) · merged Nov 2026** — CQL drew random actions from a Gaussian instead of the action box, and pooled the log-sum-exp over the wrong set. Both fixed.
-
-**[jittor](https://github.com/Jittor/jittor) · [#18033](https://github.com/Jittor/jittor/pull/18033) · adopted in [`8224841d4`](https://github.com/Jittor/jittor/commit/8224841d4)** — a TotalCodingRate anti-collapse loss ported from EMP-SSL, built only from existing operators. Closed as superseded: the maintainer picked the implementation and its tests into the library directly.
+The old code built a dense `(q·n)×(q·n)` system at every level and factorized it. But `S1ᵀ` is lower quasi-triangular, so row *i* of the answer only needs rows `0..i`. Solve it in order and the big matrix never has to exist. Maintainer's timing on a 640-state input: **7.84×** continuous, **7.26×** discrete.
 
 ## ▚ ARSENAL
 
