@@ -6,20 +6,11 @@
 
 <p align="center">
   <img alt="Open to work" src="https://img.shields.io/badge/Open%20to%20work-full--time%20roles-2ea44f?style=for-the-badge">
-  <img alt="Age 20" src="https://img.shields.io/badge/age-20-6f42c1?style=for-the-badge">
   <img alt="New Delhi, India" src="https://img.shields.io/badge/New%20Delhi-India-1f6feb?style=for-the-badge">
   <img alt="Ready to relocate" src="https://img.shields.io/badge/relocation-ready%20to%20move-f0883e?style=for-the-badge">
 </p>
 
-<p align="center"><b>I am looking for a job.</b> Full-time ML research / engineering roles. Age 20, based in New Delhi, and ready to relocate.</p>
-
-## ▚ HOW I WORK
-
-- **Assume your result is wrong** until it survives you.
-- **The caveat is part of the result.** No falsifier, no ship.
-- **Attack the state.** Compute is cheap. Memory is the bottleneck.
-- **I fail often.** The failure is what pushes me forward — a result that works first try teaches me nothing.
-- **Coffee, mathematics, the shape of things.** Code close to the metal.
+<p align="center"><b>I am looking for a job.</b> Full-time ML research / engineering roles. Based in New Delhi, and ready to relocate.</p>
 
 ## ▚ SELECTED WORK
 
@@ -48,13 +39,3 @@ C++17, Eigen as the only dependency: SLAM → mapping → Morse topology → cor
 <p align="center"><img src="assets/lyapunov.svg" alt="Before: one dense Kronecker system factorized at every level. After: block rows solved in order, each local system at most 4x4." width="100%"></p>
 
 The old code built a dense `(q·n)×(q·n)` system at every level and factorized it. But `S1ᵀ` is lower quasi-triangular, so row *i* of the answer only needs rows `0..i`. Solve it in order and the big matrix never has to exist. Maintainer's timing on a 640-state input: **7.84×** continuous, **7.26×** discrete.
-
-## ▚ AVAILABLE
-
-**Actively looking for a job** — full-time research and engineering roles where the numbers matter.
-
-- **Age** 20
-- **Location** New Delhi, India
-- **Relocation** ready to move anywhere
-
-[salujavrinda018@gmail.com](mailto:salujavrinda018@gmail.com) · [LinkedIn](https://www.linkedin.com/in/vrinda-saluja-rl/) · [GitHub](https://github.com/vrindasaluja18) · [XERJ](https://hub.xerj.org/contributors/vrindasaluja18)
