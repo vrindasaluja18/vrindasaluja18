@@ -13,12 +13,13 @@
 
 <p align="center"><b>I am looking for a job.</b> Full-time ML research / engineering roles. Age 20, based in New Delhi, and ready to relocate.</p>
 
-## ▚ DOCTRINE
+## ▚ HOW I WORK
 
 - **Assume your result is wrong** until it survives you.
 - **The caveat is part of the result.** No falsifier, no ship.
 - **Attack the state.** Compute is cheap. Memory is the bottleneck.
 - **I fail often.** The failure is what pushes me forward — a result that works first try teaches me nothing.
+- **Coffee, mathematics, the shape of things.** Code close to the metal.
 
 ## ▚ SELECTED WORK
 
@@ -49,10 +50,15 @@ AVX-512 kernels and a cost model, not a wrapper. Direct SSD reads run at **0.177
 
 ## ▚ OPEN SOURCE
 
-I want in on codebases that aren't mine — I love open source.
+**Landed so far:**
 
 **[drake](https://github.com/RobotLocomotion/drake) · [#25392](https://github.com/RobotLocomotion/drake/pull/25392) · merged Dec 2026** — the Lyapunov solvers in Drake's math library, from **O(n⁴) to O(n³)**.
-A dense Kronecker system was formed and factorized at every level of the reduced Sylvester step. Since `S1ᵀ` is lower quasi-triangular, block row *i* of the solution depends only on rows `0..i`, so block forward substitution solves it in order and no local system exceeds 4×4. The maintainer's own timing on a 640-state input: **7.84×** continuous and **7.26×** discrete on realistic dense input, **52.5×** and **35.1×** on input already in real Schur form. Largest relative Frobenius difference from the old solver: **6.23e-16**. 41 regression tests, including new leading-block cases for the 2×2 base solve.
+
+<p align="center"><img src="assets/lyapunov.svg" alt="Before: one dense Kronecker system factorized at every level. After: block rows solved in order, each local system at most 4x4." width="100%"></p>
+
+The old code built a dense `(q·n)×(q·n)` system at every level and factorized it. But `S1ᵀ` is lower quasi-triangular, so row *i* of the answer only needs rows `0..i`. Solve it in order and the big matrix never has to exist.
+
+Maintainer's timing on a 640-state input: **7.84×** continuous, **7.26×** discrete. Largest relative difference from the old solver **6.23e-16**, over 41 regression tests.
 
 **[tianshou](https://github.com/thu-ml/tianshou) · [#1316](https://github.com/thu-ml/tianshou/pull/1316) · merged Nov 2026** — CQL drew random actions from a Gaussian instead of the action box, and pooled the log-sum-exp over the wrong set. Both fixed.
 
@@ -61,10 +67,6 @@ A dense Kronecker system was formed and factorized at every level of the reduced
 ## ▚ ARSENAL
 
 C++17 · Python · JAX · PyTorch · Eigen · SIMD / AVX-512 · spectral methods · delay embedding · persistent homology · reservoir computing · SLAM · MPC
-
-## ▚ OFF THE CLOCK
-
-Coffee. Mathematics. The shape of things. Code close to the metal.
 
 ## ▚ CURRENT SIGNAL
 
