@@ -49,15 +49,6 @@ C++17, Eigen as the only dependency: SLAM → mapping → Morse topology → cor
 
 The old code built a dense `(q·n)×(q·n)` system at every level and factorized it. But `S1ᵀ` is lower quasi-triangular, so row *i* of the answer only needs rows `0..i`. Solve it in order and the big matrix never has to exist. Maintainer's timing on a 640-state input: **7.84×** continuous, **7.26×** discrete.
 
-## ▚ ARSENAL
-
-C++17 · Python · JAX · PyTorch · Eigen · SIMD / AVX-512 · spectral methods · delay embedding · persistent homology · reservoir computing · SLAM · MPC
-
-## ▚ CURRENT SIGNAL
-
-`spectral-floor` — testing whether the sampling floor binds on real Atari data.
-`ridge` — measuring the memory roof on an EPYC 9B14.
-
 ## ▚ AVAILABLE
 
 **Actively looking for a job** — full-time research and engineering roles where the numbers matter.
